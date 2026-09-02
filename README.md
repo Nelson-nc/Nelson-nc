@@ -14,6 +14,7 @@ passionate about building impactful and fun project and continuously learning ne
 [![Python](https://img.shields.io/badge/Python-696969?logo=python&logoColor=fff)](#)
 [![C](https://img.shields.io/badge/C-696969?logo=c&logoColor=white)](#)
 [![C++](https://img.shields.io/badge/C++-%23696969.svg?logo=c%2B%2B&logoColor=white)](#)
+[![C#](https://img.shields.io/badge/Csharp-%23696969.svg?logo=csharp&logoColor=white)](#)
 [![HTML](https://img.shields.io/badge/HTML-%23696969.svg?logo=html5&logoColor=white)](#)
 [![CSS](https://img.shields.io/badge/CSS-696969?logo=css&logoColor=fff)](#)
 [![JavaScript](https://img.shields.io/badge/JavaScript-696969?logo=javascript&logoColor=fff)](#)
