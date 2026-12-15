@@ -23,10 +23,8 @@ passionate about building impactful and fun project and continuously learning ne
 
 #### Framework
 [![Django](https://img.shields.io/badge/Django-%23696969.svg?logo=django&logoColor=white)](#)
-[![Vue.js](https://img.shields.io/badge/Vue.js-696969?logo=vuedotjs&logoColor=fff)](#)
 [![React](https://img.shields.io/badge/React-%23696969.svg?logo=react&logoColor=%23fff)](#)
-[![MySQL](https://img.shields.io/badge/MySQL-696969?logo=mysql&logoColor=fff)](#)
-[![Scikit-learn](https://img.shields.io/badge/-scikit--learn-%23696969?logo=scikit-learn&logoColor=white)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgeSQL-696969?logo=postgresql&logoColor=fff)](#)
 <!--
 [![Vulkan](https://img.shields.io/badge/Vulkan-AE0F28?logo=Vulkan&logoColor=fff)](#)
 [![Godot Engine](https://img.shields.io/badge/Godot-%23FFFFFF.svg?logo=godot-engine)](#)
