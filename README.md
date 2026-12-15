@@ -1,4 +1,4 @@
-## Hi there 👋 i'm Nelson nc
+## Hi there, i'm Nelson nc
 
 welcome to my GitHub profile, i am a software engineer,
 passionate about building impactful and fun project and continuously learning new technology.
